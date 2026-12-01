@@ -77,6 +77,18 @@ def fetch_fedinvest():
         print(f"  FedInvest prices unavailable ({e}); using the yield curve")
         return None, {}
 
+def treasurydirect_coupon(cusip):
+    """Coupon from TreasuryDirect's securities service, for an auctioned TIPS whose rate FiscalData left blank
+    (seen with the October 2031 5-year, 91282CRR4, auctioned Oct 22, 2026). Returns None if it is not set there either."""
+    try:
+        rows = json.loads(get(f"https://www.treasurydirect.gov/TA_WS/securities/search?cusip={cusip}&format=json"))
+        for r in rows:
+            if str(r.get("reopening")) == "No" and str(r.get("interestRate") or "").strip() not in ("", "null"):
+                return float(r["interestRate"])
+    except Exception as e:
+        print(f"  TreasuryDirect coupon lookup failed for {cusip} ({e})")
+    return None
+
 def coupon_dates(b, settle):
     m = date.fromisoformat(b["maturity"]); out = []
     for y in range(settle.year - 1, m.year + 1):
@@ -175,10 +187,16 @@ def main():
     bonds = []
     for r in rows:
         # skip announced auctions that have not happened or settled yet (coupon or reference CPI still blank)
-        if any(str(r.get(k)).strip().lower() in ("", "null", "none") for k in ("int_rate", "ref_cpi_on_dated_date", "dated_date")):
+        blank = lambda k: str(r.get(k)).strip().lower() in ("", "null", "none")
+        if blank("ref_cpi_on_dated_date") or blank("dated_date"):
             continue
         if date.fromisoformat(r["dated_date"]) > settle:
             continue
+        if blank("int_rate"):  # FiscalData sometimes never fills in the coupon of an auctioned bond; ask TreasuryDirect
+            c = treasurydirect_coupon(r["cusip"])
+            if c is None: continue
+            print(f"  {r['cusip']}: coupon {c:.3f}% taken from TreasuryDirect (blank at FiscalData)")
+            r["int_rate"] = str(c)
         term = r["original_security_term"].split("-")[0] + "-year"
         m = date.fromisoformat(r["maturity_date"])
         bonds.append(dict(cusip=r["cusip"], term=term, coupon=float(r["int_rate"]), dated=r["dated_date"],
