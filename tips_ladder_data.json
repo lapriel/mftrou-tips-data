@@ -94,18 +94,18 @@
   },
   {
    "year": 2032,
-   "cusip": "91282CDX6",
-   "term": "10-year",
-   "coupon": 0.125,
-   "dated": "2022-01-15",
-   "maturity": "2032-01-15",
-   "refCpi": 277.20274,
-   "name": "0.125% TIPS of January 2032",
-   "issued": "2022",
-   "indexRatio": 1.21557,
-   "price": 87.96875,
-   "dirty": 0.880163,
-   "ytm": 2.654
+   "cusip": "91282CRR4",
+   "term": "5-year",
+   "coupon": 2.25,
+   "dated": "2026-10-15",
+   "maturity": "2031-10-15",
+   "refCpi": 334.39761,
+   "name": "2.250% TIPS of October 2031",
+   "issued": "2026",
+   "indexRatio": 1.00766,
+   "price": 98.359375,
+   "dirty": 0.986561,
+   "ytm": 2.611
   },
   {
    "year": 2033,
@@ -471,44 +471,44 @@
    "maturity": "2028-10-15",
    "fundsYear": 2029,
    "fee": 0.1,
-   "holdingsAsOf": "Nov 30, 2026",
+   "holdingsAsOf": "Nov 27, 2026",
    "url": "https://www.ishares.com/us/products/333132/ishares-ibonds-oct-2028-term-tips-etf",
    "holdings": [
     {
      "cusip": "91282CJH5",
      "parShare": 0.228256,
      "weight": 23.13,
-     "realYtm": 2.81
+     "realYtm": 2.82
     },
     {
      "cusip": "91282CGW5",
-     "parShare": 0.223362,
+     "parShare": 0.22336,
      "weight": 22.16,
-     "realYtm": 3.29
+     "realYtm": 3.3
     },
     {
      "cusip": "9128283R9",
-     "parShare": 0.203233,
+     "parShare": 0.203234,
      "weight": 20.08,
      "realYtm": 3.39
     },
     {
      "cusip": "912828Y38",
-     "parShare": 0.175964,
+     "parShare": 0.175965,
      "weight": 17.38,
-     "realYtm": 2.83
+     "realYtm": 2.84
     },
     {
      "cusip": "912810FD5",
      "parShare": 0.085777,
      "weight": 8.81,
-     "realYtm": 3.34
+     "realYtm": 3.35
     },
     {
      "cusip": "912810PV4",
      "parShare": 0.083408,
      "weight": 8.4,
-     "realYtm": 3.4
+     "realYtm": 3.42
     }
    ]
   },
@@ -518,7 +518,7 @@
    "maturity": "2029-10-15",
    "fundsYear": 2030,
    "fee": 0.1,
-   "holdingsAsOf": "Nov 30, 2026",
+   "holdingsAsOf": "Nov 27, 2026",
    "url": "https://www.ishares.com/us/products/333141/ishares-ibonds-oct-2029-term-tips-etf",
    "holdings": [
     {
@@ -535,13 +535,13 @@
     },
     {
      "cusip": "9128287D6",
-     "parShare": 0.181979,
-     "weight": 17.53,
-     "realYtm": 2.69
+     "parShare": 0.181978,
+     "weight": 17.52,
+     "realYtm": 2.7
     },
     {
      "cusip": "9128285W6",
-     "parShare": 0.154091,
+     "parShare": 0.154092,
      "weight": 15.18,
      "realYtm": 2.93
     },
@@ -549,13 +549,13 @@
      "cusip": "912810FH6",
      "parShare": 0.099976,
      "weight": 10.51,
-     "realYtm": 2.95
+     "realYtm": 2.96
     },
     {
      "cusip": "912810PZ5",
      "parShare": 0.078545,
      "weight": 8.05,
-     "realYtm": 2.95
+     "realYtm": 2.96
     }
    ]
   },
@@ -600,26 +600,32 @@
    "maturity": "2031-10-15",
    "fundsYear": 2032,
    "fee": 0.1,
-   "holdingsAsOf": "Nov 30, 2026",
+   "holdingsAsOf": "Nov 27, 2026",
    "url": "https://www.ishares.com/us/products/333121/ishares-ibonds-oct-2031-term-tips-etf",
    "holdings": [
     {
      "cusip": "91282CQP9",
-     "parShare": 0.355402,
+     "parShare": 0.301811,
      "weight": 30.75,
-     "realYtm": 2.71
+     "realYtm": 2.72
     },
     {
      "cusip": "91282CCM1",
-     "parShare": 0.324905,
-     "weight": 26.68,
+     "parShare": 0.276037,
+     "weight": 26.69,
      "realYtm": 2.59
     },
     {
      "cusip": "91282CBF7",
-     "parShare": 0.319693,
-     "weight": 26.47,
-     "realYtm": 2.69
+     "parShare": 0.271486,
+     "weight": 26.48,
+     "realYtm": 2.68
+    },
+    {
+     "cusip": "91282CRR4",
+     "parShare": 0.150666,
+     "weight": 16.07,
+     "realYtm": 2.63
     }
    ]
   },
@@ -704,20 +710,20 @@
    "maturity": "2035-10-15",
    "fundsYear": 2036,
    "fee": 0.1,
-   "holdingsAsOf": "Nov 30, 2026",
+   "holdingsAsOf": "Nov 27, 2026",
    "url": "https://www.ishares.com/us/products/342148/ishares-ibonds-oct-2035-term-tips-etf",
    "holdings": [
     {
      "cusip": "91282CNS6",
-     "parShare": 0.513981,
+     "parShare": 0.513929,
      "weight": 50.82,
-     "realYtm": 2.76
+     "realYtm": 2.77
     },
     {
      "cusip": "91282CML2",
-     "parShare": 0.486019,
-     "weight": 49.15,
-     "realYtm": 2.77
+     "parShare": 0.486071,
+     "weight": 49.16,
+     "realYtm": 2.78
     }
    ]
   },
@@ -727,19 +733,19 @@
    "maturity": "2036-10-15",
    "fundsYear": 2037,
    "fee": 0.1,
-   "holdingsAsOf": "Nov 30, 2026",
+   "holdingsAsOf": "Nov 27, 2026",
    "url": "https://www.ishares.com/us/products/350034/ishares-ibonds-oct-2036-term-tips-etf",
    "holdings": [
     {
-     "cusip": "91282CRE3",
-     "parShare": 0.498401,
-     "weight": 50.91,
-     "realYtm": 2.8
+     "cusip": "91282CPU9",
+     "parShare": 0.587241,
+     "weight": 57.65,
+     "realYtm": 2.82
     },
     {
-     "cusip": "91282CPU9",
-     "parShare": 0.501599,
-     "weight": 49.06,
+     "cusip": "91282CRE3",
+     "parShare": 0.412759,
+     "weight": 42.31,
      "realYtm": 2.81
     }
    ]
@@ -1081,6 +1087,20 @@
    "price": 89.375,
    "dirty": 0.894226,
    "ytm": 2.582
+  },
+  {
+   "cusip": "91282CRR4",
+   "term": "5-year",
+   "coupon": 2.25,
+   "dated": "2026-10-15",
+   "maturity": "2031-10-15",
+   "refCpi": 334.39761,
+   "name": "2.250% TIPS of October 2031",
+   "issued": "2026",
+   "indexRatio": 1.00766,
+   "price": 98.359375,
+   "dirty": 0.986561,
+   "ytm": 2.611
   },
   {
    "cusip": "91282CDX6",
