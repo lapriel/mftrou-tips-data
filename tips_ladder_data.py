@@ -19,16 +19,39 @@ previous October and that January with the lowest index ratio, which is the 5-ye
 exists; otherwise the earliest maturity in the year. Bonds maturing within 60 days of settlement are skipped. 2037-2039 have no maturities and are funded in the
 page with extra January 2036 TIPS.
 """
-import csv, http.cookiejar, io, json, re, sys, urllib.parse, urllib.request
+import csv, http.cookiejar, io, json, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import date, timedelta
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 
-def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read().decode("utf-8", "replace")
+def get(url, tries=3):
+    """Fetch a URL as text. Retries timeouts, dropped connections and server-side errors (5xx, 429); a 4xx fails at once."""
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if (e.code < 500 and e.code != 429) or i == tries - 1: raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if i == tries - 1: raise
+        time.sleep(10 * (i + 1))
+
+def treasurydirect_ref_cpi(bonds, settle):
+    """Reference CPI for the settlement date from TreasuryDirect's index service, for the days when FiscalData
+    has not loaded the new month yet (seen Dec 1, 2026: TreasuryDirect had December since Nov 10, FiscalData
+    stopped at Nov 30). The reference CPI for a date is the same for every TIPS, so one bond is enough; the
+    most recently issued bonds have the shortest histories. Returns None if it cannot be found."""
+    for b in sorted(bonds, key=lambda b: b["dated"], reverse=True)[:3]:
+        try:
+            rows = json.loads(get(f"https://www.treasurydirect.gov/TA_WS/secindex/search?cusip={b['cusip']}&format=json"))
+            for r in rows:
+                if r.get("indexType") == "CPI" and str(r.get("indexDate"))[:10] == settle.isoformat() and r.get("referenceCPI"):
+                    return float(r["referenceCPI"])
+        except Exception as e:
+            print(f"  TreasuryDirect index lookup failed for {b['cusip']} ({e})")
+    return None
 
 FEDINVEST = "https://www.treasurydirect.gov/GA-FI/FedInvest/selectSecurityPriceDate"
 
@@ -168,8 +191,12 @@ def main():
     url = ("https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/tips_cpi_data_detail"
            f"?filter=index_date:eq:{settle}&fields=cusip,index_ratio,ref_cpi&page[size]=500")
     ir = {r["cusip"]: (float(r["index_ratio"]), float(r["ref_cpi"])) for r in json.loads(get(url))["data"]}
-    if not ir: sys.exit(f"Treasury has not published index ratios for {settle} yet; pass an earlier --settle.")
-    ref = next(iter(ir.values()))[1]
+    if ir:
+        ref = next(iter(ir.values()))[1]
+    else:  # FiscalData is behind; take the day's reference CPI from TreasuryDirect and compute each ratio below
+        ref = treasurydirect_ref_cpi(bonds, settle)
+        if ref is None: sys.exit(f"Treasury has not published index ratios for {settle} yet; pass an earlier --settle.")
+        print(f"  FiscalData has no index ratios for {settle} yet; using TreasuryDirect's reference CPI {ref}")
     for b in bonds:
         if b["cusip"] in ir: b["indexRatio"] = round(ir[b["cusip"]][0], 5)
         else: b["indexRatio"] = round(ref / b["refCpi"], 5)
