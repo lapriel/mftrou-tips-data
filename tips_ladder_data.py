@@ -20,7 +20,7 @@ exists; otherwise the earliest maturity in the year. Bonds maturing within 60 da
 page with extra January 2036 TIPS.
 """
 import csv, http.cookiejar, io, json, re, sys, time, urllib.error, urllib.parse, urllib.request
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -37,6 +37,33 @@ def get(url, tries=3):
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             if i == tries - 1: raise
         time.sleep(10 * (i + 1))
+
+RATES = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+
+def treasury_rates(legacy_type, archive_base, year):
+    """Newest row of a Treasury daily rate table (column name -> value, with "Date" as MM/DD/YYYY).
+    Treasury moved these files when it rebuilt home.treasury.gov (the old CSV address began returning 404 on
+    Dec 1, 2026), so try the new yearly CSV, then the site's own latest-day JSON, then the old address, then
+    last year's CSV (for the first days of January)."""
+    def newest(text):
+        rows = [r for r in csv.DictReader(io.StringIO(text.lstrip("\ufeff"))) if r.get("Date")]
+        return max(rows, key=lambda r: datetime.strptime(r["Date"].strip(), "%m/%d/%Y")) if rows else None
+    def from_json(text):
+        cur = json.loads(text).get("current") or {}
+        return cur if cur.get("Date") else None
+    sources = [(f"{RATES}/daily-treasury-rate-archives/{archive_base}-{year}.csv", newest),
+               (f"https://home.treasury.gov/api/rates/{legacy_type}/current.json", from_json),
+               (f"{RATES}/daily-treasury-rates.csv/{year}/all?type={legacy_type}&field_tdr_date_value={year}&page&_format=csv", newest),
+               (f"{RATES}/daily-treasury-rate-archives/{archive_base}-{year - 1}.csv", newest)]
+    errors = []
+    for url, parse in sources:
+        try:
+            row = parse(get(url))
+            if row: return row
+            errors.append(f"{url}: no rows")
+        except Exception as e:
+            errors.append(f"{url}: {e}")
+    raise RuntimeError(f"Treasury {legacy_type} rates unavailable: " + "; ".join(errors))
 
 def treasurydirect_ref_cpi(bonds, settle):
     """Reference CPI for the settlement date from TreasuryDirect's index service, for the days when FiscalData
@@ -220,9 +247,7 @@ def main():
         else: b["indexRatio"] = round(ref / b["refCpi"], 5)
 
     # 3. Real yield curve: Treasury 5/7/10/20/30 (latest) and Fed fitted 2/3/4 (latest), Fed shifted to Treasury 5-year level
-    tcsv = get(f"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{settle.year}/all?type=daily_treasury_real_yield_curve&field_tdr_date_value={settle.year}&page&_format=csv")
-    trows = list(csv.DictReader(io.StringIO(tcsv)))
-    t = trows[0]  # newest first
+    t = treasury_rates("daily_treasury_real_yield_curve", "par-real-yield-curve-rates", settle.year)
     def tv(k):
         for kk in t:
             if kk.strip().upper().startswith(k): return float(t[kk])
@@ -266,8 +291,7 @@ def main():
     # breakeven inflation. Checked Sept 29, 2026 against broker quotes: within a few bp.
     short_note = ""
     try:
-        ncsv = get(f"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{settle.year}/all?type=daily_treasury_yield_curve&field_tdr_date_value={settle.year}&page&_format=csv")
-        nrow = list(csv.DictReader(io.StringIO(ncsv)))[0]
+        nrow = treasury_rates("daily_treasury_yield_curve", "par-yield-curve-rates", settle.year)
         def nv(k):
             for kk in nrow:
                 if kk.strip().upper().startswith(k): return float(nrow[kk])
