@@ -1,19 +1,19 @@
 {
- "dataAsOf": "2026-12-11",
+ "dataAsOf": "2026-12-12",
  "settlement": "2026-12-14",
  "refCpiSettlement": 337.17945,
- "yieldsAsOf": "12/10/2026",
- "pricesAsOf": "2026-12-10",
- "priceNote": "Bond prices: Treasury FedInvest prices for 2026-12-10 (buy price, or end of day where there is no buy price). Yields are computed from each price.",
- "yieldNote": "Treasury par real yield curve (5-30 yr) as of 12/10/2026, used only for bonds without a price. Under 5 yr: Treasury nominal 6-month and 1-year yields (12/10/2026) less the Fed 2-year breakeven inflation rate (1.81%), interpolated to the 5-year.",
+ "yieldsAsOf": "12/11/2026",
+ "pricesAsOf": "2026-12-11",
+ "priceNote": "Bond prices: Treasury FedInvest prices for 2026-12-11 (buy price, or end of day where there is no buy price). Yields are computed from each price.",
+ "yieldNote": "Treasury par real yield curve (5-30 yr) as of 12/11/2026, used only for bonds without a price. Under 5 yr: Treasury nominal 6-month and 1-year yields (12/11/2026) less the Fed 2-year breakeven inflation rate (1.81%), interpolated to the 5-year.",
  "curve": {
-  "0.5": 2.73,
-  "1": 2.89,
+  "0.5": 2.74,
+  "1": 2.88,
   "5": 2.64,
   "7": 2.71,
-  "10": 2.8,
-  "20": 3.04,
-  "30": 3.18
+  "10": 2.79,
+  "20": 3.03,
+  "30": 3.17
  },
  "selectionRule": "Each income year is funded by the TIPS maturing between the previous October and that January with the lowest index ratio (the 5-year issue where one exists); otherwise the earliest maturity in the year. Bonds maturing within 60 days of settlement are skipped.",
  "ladder": [
@@ -28,9 +28,9 @@
    "name": "0.125% TIPS of April 2027",
    "issued": "2022",
    "indexRatio": 1.1942,
-   "price": 98.59375,
-   "dirty": 0.986144,
-   "ytm": 4.412
+   "price": 98.5,
+   "dirty": 0.985206,
+   "ytm": 4.704
   },
   {
    "year": 2028,
@@ -43,9 +43,9 @@
    "name": "1.625% TIPS of October 2027",
    "issued": "2022",
    "indexRatio": 1.13824,
-   "price": 98.875,
-   "dirty": 0.991429,
-   "ytm": 2.998
+   "price": 98.8125,
+   "dirty": 0.990804,
+   "ytm": 3.075
   },
   {
    "year": 2029,
@@ -73,9 +73,9 @@
    "name": "1.625% TIPS of October 2029",
    "issued": "2024",
    "indexRatio": 1.07158,
-   "price": 97.15625,
-   "dirty": 0.974241,
-   "ytm": 2.672
+   "price": 97.1875,
+   "dirty": 0.974554,
+   "ytm": 2.66
   },
   {
    "year": 2031,
@@ -88,9 +88,9 @@
    "name": "1.125% TIPS of October 2030",
    "issued": "2025",
    "indexRatio": 1.04239,
-   "price": 94.53125,
-   "dirty": 0.947167,
-   "ytm": 2.633
+   "price": 94.625,
+   "dirty": 0.948104,
+   "ytm": 2.606
   },
   {
    "year": 2032,
@@ -103,9 +103,9 @@
    "name": "2.250% TIPS of October 2031",
    "issued": "2026",
    "indexRatio": 1.00832,
-   "price": 98.28125,
-   "dirty": 0.986521,
-   "ytm": 2.631
+   "price": 98.375,
+   "dirty": 0.987459,
+   "ytm": 2.61
   },
   {
    "year": 2033,
@@ -118,9 +118,9 @@
    "name": "1.125% TIPS of January 2033",
    "issued": "2023",
    "indexRatio": 1.13195,
-   "price": 91.25,
-   "dirty": 0.917147,
-   "ytm": 2.692
+   "price": 91.40625,
+   "dirty": 0.918709,
+   "ytm": 2.663
   },
   {
    "year": 2034,
@@ -133,9 +133,9 @@
    "name": "1.750% TIPS of January 2034",
    "issued": "2024",
    "indexRatio": 1.09691,
-   "price": 93.75,
-   "dirty": 0.944728,
-   "ytm": 2.725
+   "price": 93.9375,
+   "dirty": 0.946603,
+   "ytm": 2.695
   },
   {
    "year": 2035,
@@ -148,9 +148,9 @@
    "name": "2.125% TIPS of January 2035",
    "issued": "2025",
    "indexRatio": 1.06842,
-   "price": 95.40625,
-   "dirty": 0.96284,
-   "ytm": 2.762
+   "price": 95.59375,
+   "dirty": 0.964715,
+   "ytm": 2.736
   },
   {
    "year": 2036,
@@ -163,9 +163,9 @@
    "name": "1.875% TIPS of January 2036",
    "issued": "2026",
    "indexRatio": 1.03768,
-   "price": 92.59375,
-   "dirty": 0.933682,
-   "ytm": 2.804
+   "price": 92.8125,
+   "dirty": 0.93587,
+   "ytm": 2.775
   },
   {
    "year": 2040,
@@ -178,9 +178,9 @@
    "name": "2.125% TIPS of February 2040",
    "issued": "2010",
    "indexRatio": 1.56001,
-   "price": 90.859375,
-   "dirty": 0.915581,
-   "ytm": 2.968
+   "price": 91.109375,
+   "dirty": 0.918081,
+   "ytm": 2.944
   },
   {
    "year": 2041,
@@ -193,9 +193,9 @@
    "name": "2.125% TIPS of February 2041",
    "issued": "2011",
    "indexRatio": 1.5397,
-   "price": 89.609375,
-   "dirty": 0.903081,
-   "ytm": 3.032
+   "price": 89.890625,
+   "dirty": 0.905893,
+   "ytm": 3.006
   },
   {
    "year": 2042,
@@ -208,9 +208,9 @@
    "name": "0.750% TIPS of February 2042",
    "issued": "2012",
    "indexRatio": 1.4922,
-   "price": 71.75,
-   "dirty": 0.719966,
-   "ytm": 3.098
+   "price": 72.046875,
+   "dirty": 0.722935,
+   "ytm": 3.068
   },
   {
    "year": 2043,
@@ -223,9 +223,9 @@
    "name": "0.625% TIPS of February 2043",
    "issued": "2013",
    "indexRatio": 1.46657,
-   "price": 68.359375,
-   "dirty": 0.685649,
-   "ytm": 3.134
+   "price": 68.640625,
+   "dirty": 0.688461,
+   "ytm": 3.106
   },
   {
    "year": 2044,
@@ -238,9 +238,9 @@
    "name": "1.375% TIPS of February 2044",
    "issued": "2014",
    "indexRatio": 1.44676,
-   "price": 76.3125,
-   "dirty": 0.767646,
-   "ytm": 3.175
+   "price": 76.59375,
+   "dirty": 0.770459,
+   "ytm": 3.15
   },
   {
    "year": 2045,
@@ -253,9 +253,9 @@
    "name": "0.750% TIPS of February 2045",
    "issued": "2015",
    "indexRatio": 1.43187,
-   "price": 66.46875,
-   "dirty": 0.667154,
-   "ytm": 3.197
+   "price": 66.734375,
+   "dirty": 0.66981,
+   "ytm": 3.172
   },
   {
    "year": 2046,
@@ -268,9 +268,9 @@
    "name": "1.000% TIPS of February 2046",
    "issued": "2016",
    "indexRatio": 1.42303,
-   "price": 68.515625,
-   "dirty": 0.688444,
-   "ytm": 3.212
+   "price": 68.765625,
+   "dirty": 0.690944,
+   "ytm": 3.19
   },
   {
    "year": 2047,
@@ -283,9 +283,9 @@
    "name": "0.875% TIPS of February 2047",
    "issued": "2017",
    "indexRatio": 1.39681,
-   "price": 65.40625,
-   "dirty": 0.65694,
-   "ytm": 3.22
+   "price": 65.671875,
+   "dirty": 0.659596,
+   "ytm": 3.197
   },
   {
    "year": 2048,
@@ -298,9 +298,9 @@
    "name": "1.000% TIPS of February 2048",
    "issued": "2018",
    "indexRatio": 1.36733,
-   "price": 66.015625,
-   "dirty": 0.663444,
-   "ytm": 3.228
+   "price": 66.296875,
+   "dirty": 0.666257,
+   "ytm": 3.205
   },
   {
    "year": 2049,
@@ -313,9 +313,9 @@
    "name": "1.000% TIPS of February 2049",
    "issued": "2019",
    "indexRatio": 1.33995,
-   "price": 64.984375,
-   "dirty": 0.653132,
-   "ytm": 3.222
+   "price": 65.296875,
+   "dirty": 0.656257,
+   "ytm": 3.197
   },
   {
    "year": 2050,
@@ -328,9 +328,9 @@
    "name": "0.250% TIPS of February 2050",
    "issued": "2020",
    "indexRatio": 1.3115,
-   "price": 51.671875,
-   "dirty": 0.517541,
-   "ytm": 3.228
+   "price": 51.953125,
+   "dirty": 0.520353,
+   "ytm": 3.203
   },
   {
    "year": 2051,
@@ -343,9 +343,9 @@
    "name": "0.125% TIPS of February 2051",
    "issued": "2021",
    "indexRatio": 1.29509,
-   "price": 48.359375,
-   "dirty": 0.484005,
-   "ytm": 3.214
+   "price": 48.640625,
+   "dirty": 0.486817,
+   "ytm": 3.189
   },
   {
    "year": 2052,
@@ -358,9 +358,9 @@
    "name": "0.125% TIPS of February 2052",
    "issued": "2022",
    "indexRatio": 1.21124,
-   "price": 46.984375,
-   "dirty": 0.470255,
-   "ytm": 3.212
+   "price": 47.265625,
+   "dirty": 0.473067,
+   "ytm": 3.187
   },
   {
    "year": 2053,
@@ -373,9 +373,9 @@
    "name": "1.500% TIPS of February 2053",
    "issued": "2023",
    "indexRatio": 1.13431,
-   "price": 69.65625,
-   "dirty": 0.701495,
-   "ytm": 3.225
+   "price": 69.984375,
+   "dirty": 0.704776,
+   "ytm": 3.202
   },
   {
    "year": 2054,
@@ -388,9 +388,9 @@
    "name": "2.125% TIPS of February 2054",
    "issued": "2024",
    "indexRatio": 1.09865,
-   "price": 80.125,
-   "dirty": 0.808237,
-   "ytm": 3.229
+   "price": 80.46875,
+   "dirty": 0.811675,
+   "ytm": 3.207
   },
   {
    "year": 2055,
@@ -403,9 +403,9 @@
    "name": "2.375% TIPS of February 2055",
    "issued": "2025",
    "indexRatio": 1.06855,
-   "price": 84.53125,
-   "dirty": 0.853122,
-   "ytm": 3.214
+   "price": 84.921875,
+   "dirty": 0.857028,
+   "ytm": 3.19
   },
   {
    "year": 2056,
@@ -418,9 +418,9 @@
    "name": "2.375% TIPS of February 2056",
    "issued": "2026",
    "indexRatio": 1.04039,
-   "price": 84.578125,
-   "dirty": 0.85359,
-   "ytm": 3.191
+   "price": 84.96875,
+   "dirty": 0.857497,
+   "ytm": 3.168
   }
  ],
  "etfs": [
@@ -687,20 +687,20 @@
    "maturity": "2034-10-15",
    "fundsYear": 2035,
    "fee": 0.1,
-   "holdingsAsOf": "Dec 09, 2026",
+   "holdingsAsOf": "Dec 10, 2026",
    "url": "https://www.ishares.com/us/products/337462/ishares-ibonds-oct-2034-term-tips-etf",
    "holdings": [
     {
      "cusip": "91282CLE9",
      "parShare": 0.509508,
-     "weight": 51.12,
-     "realYtm": 2.75
+     "weight": 51.13,
+     "realYtm": 2.64
     },
     {
      "cusip": "91282CJY8",
      "parShare": 0.490492,
-     "weight": 48.86,
-     "realYtm": 2.78
+     "weight": 48.85,
+     "realYtm": 2.67
     }
    ]
   },
@@ -790,9 +790,9 @@
    "name": "0.125% TIPS of April 2027",
    "issued": "2022",
    "indexRatio": 1.1942,
-   "price": 98.59375,
-   "dirty": 0.986144,
-   "ytm": 4.412
+   "price": 98.5,
+   "dirty": 0.985206,
+   "ytm": 4.704
   },
   {
    "cusip": "9128282L3",
@@ -804,9 +804,9 @@
    "name": "0.375% TIPS of July 2027",
    "issued": "2017",
    "indexRatio": 1.37839,
-   "price": 98.59375,
-   "dirty": 0.987486,
-   "ytm": 2.825
+   "price": 98.5,
+   "dirty": 0.986549,
+   "ytm": 2.991
   },
   {
    "cusip": "91282CFR7",
@@ -818,9 +818,9 @@
    "name": "1.625% TIPS of October 2027",
    "issued": "2022",
    "indexRatio": 1.13824,
-   "price": 98.875,
-   "dirty": 0.991429,
-   "ytm": 2.998
+   "price": 98.8125,
+   "dirty": 0.990804,
+   "ytm": 3.075
   },
   {
    "cusip": "912810PV4",
@@ -832,9 +832,9 @@
    "name": "1.750% TIPS of January 2028",
    "issued": "2008",
    "indexRatio": 1.60948,
-   "price": 98.421875,
-   "dirty": 0.991447,
-   "ytm": 3.239
+   "price": 98.359375,
+   "dirty": 0.990822,
+   "ytm": 3.298
   },
   {
    "cusip": "9128283R9",
@@ -846,9 +846,9 @@
    "name": "0.500% TIPS of January 2028",
    "issued": "2018",
    "indexRatio": 1.36695,
-   "price": 97.09375,
-   "dirty": 0.973003,
-   "ytm": 3.243
+   "price": 97.03125,
+   "dirty": 0.972378,
+   "ytm": 3.303
   },
   {
    "cusip": "912810FD5",
@@ -860,9 +860,9 @@
    "name": "3.625% TIPS of April 2028",
    "issued": "1998",
    "indexRatio": 2.0847,
-   "price": 100.515625,
-   "dirty": 1.011132,
-   "ytm": 3.223
+   "price": 100.46875,
+   "dirty": 1.010663,
+   "ytm": 3.259
   },
   {
    "cusip": "91282CGW5",
@@ -874,9 +874,9 @@
    "name": "1.250% TIPS of April 2028",
    "issued": "2023",
    "indexRatio": 1.12412,
-   "price": 97.4375,
-   "dirty": 0.976435,
-   "ytm": 3.223
+   "price": 97.40625,
+   "dirty": 0.976123,
+   "ytm": 3.248
   },
   {
    "cusip": "912828Y38",
@@ -916,9 +916,9 @@
    "name": "2.500% TIPS of January 2029",
    "issued": "2009",
    "indexRatio": 1.57047,
-   "price": 99.203125,
-   "dirty": 1.002357,
-   "ytm": 2.893
+   "price": 99.1875,
+   "dirty": 1.002201,
+   "ytm": 2.901
   },
   {
    "cusip": "9128285W6",
@@ -930,9 +930,9 @@
    "name": "0.875% TIPS of January 2029",
    "issued": "2019",
    "indexRatio": 1.33535,
-   "price": 95.9375,
-   "dirty": 0.962989,
-   "ytm": 2.892
+   "price": 95.953125,
+   "dirty": 0.963145,
+   "ytm": 2.884
   },
   {
    "cusip": "912810FH6",
@@ -944,9 +944,9 @@
    "name": "3.875% TIPS of April 2029",
    "issued": "1999",
    "indexRatio": 2.05105,
-   "price": 102.171875,
-   "dirty": 1.028106,
-   "ytm": 2.905
+   "price": 102.140625,
+   "dirty": 1.027794,
+   "ytm": 2.918
   },
   {
    "cusip": "91282CKL4",
@@ -958,9 +958,9 @@
    "name": "2.125% TIPS of April 2029",
    "issued": "2024",
    "indexRatio": 1.09011,
-   "price": 98.21875,
-   "dirty": 0.98569,
-   "ytm": 2.919
+   "price": 98.25,
+   "dirty": 0.986003,
+   "ytm": 2.904
   },
   {
    "cusip": "9128287D6",
@@ -972,9 +972,9 @@
    "name": "0.250% TIPS of July 2029",
    "issued": "2019",
    "indexRatio": 1.31817,
-   "price": 94.0,
-   "dirty": 0.941033,
-   "ytm": 2.668
+   "price": 94.015625,
+   "dirty": 0.941189,
+   "ytm": 2.662
   },
   {
    "cusip": "91282CLV1",
@@ -986,9 +986,9 @@
    "name": "1.625% TIPS of October 2029",
    "issued": "2024",
    "indexRatio": 1.07158,
-   "price": 97.15625,
-   "dirty": 0.974241,
-   "ytm": 2.672
+   "price": 97.1875,
+   "dirty": 0.974554,
+   "ytm": 2.66
   },
   {
    "cusip": "912828Z37",
@@ -1000,9 +1000,9 @@
    "name": "0.125% TIPS of January 2030",
    "issued": "2020",
    "indexRatio": 1.31054,
-   "price": 92.25,
-   "dirty": 0.923016,
-   "ytm": 2.76
+   "price": 92.3125,
+   "dirty": 0.923641,
+   "ytm": 2.738
   },
   {
    "cusip": "91282CNB3",
@@ -1014,9 +1014,9 @@
    "name": "1.625% TIPS of April 2030",
    "issued": "2025",
    "indexRatio": 1.05922,
-   "price": 96.3125,
-   "dirty": 0.965804,
-   "ytm": 2.791
+   "price": 96.375,
+   "dirty": 0.966429,
+   "ytm": 2.77
   },
   {
    "cusip": "912828ZZ6",
@@ -1028,9 +1028,9 @@
    "name": "0.125% TIPS of July 2030",
    "issued": "2020",
    "indexRatio": 1.3151,
-   "price": 91.515625,
-   "dirty": 0.915673,
-   "ytm": 2.621
+   "price": 91.59375,
+   "dirty": 0.916454,
+   "ytm": 2.597
   },
   {
    "cusip": "91282CPH8",
@@ -1042,9 +1042,9 @@
    "name": "1.125% TIPS of October 2030",
    "issued": "2025",
    "indexRatio": 1.04239,
-   "price": 94.53125,
-   "dirty": 0.947167,
-   "ytm": 2.633
+   "price": 94.625,
+   "dirty": 0.948104,
+   "ytm": 2.606
   },
   {
    "cusip": "91282CBF7",
@@ -1056,9 +1056,9 @@
    "name": "0.125% TIPS of January 2031",
    "issued": "2021",
    "indexRatio": 1.29527,
-   "price": 90.15625,
-   "dirty": 0.902079,
-   "ytm": 2.684
+   "price": 90.25,
+   "dirty": 0.903016,
+   "ytm": 2.658
   },
   {
    "cusip": "91282CQP9",
@@ -1070,9 +1070,9 @@
    "name": "1.250% TIPS of April 2031",
    "issued": "2026",
    "indexRatio": 1.0344,
-   "price": 94.03125,
-   "dirty": 0.942373,
-   "ytm": 2.719
+   "price": 94.125,
+   "dirty": 0.94331,
+   "ytm": 2.695
   },
   {
    "cusip": "91282CCM1",
@@ -1084,9 +1084,9 @@
    "name": "0.125% TIPS of July 2031",
    "issued": "2021",
    "indexRatio": 1.25803,
-   "price": 89.375,
-   "dirty": 0.894266,
-   "ytm": 2.599
+   "price": 89.46875,
+   "dirty": 0.895204,
+   "ytm": 2.576
   },
   {
    "cusip": "91282CRR4",
@@ -1098,9 +1098,9 @@
    "name": "2.250% TIPS of October 2031",
    "issued": "2026",
    "indexRatio": 1.00832,
-   "price": 98.28125,
-   "dirty": 0.986521,
-   "ytm": 2.631
+   "price": 98.375,
+   "dirty": 0.987459,
+   "ytm": 2.61
   },
   {
    "cusip": "91282CDX6",
@@ -1112,9 +1112,9 @@
    "name": "0.125% TIPS of January 2032",
    "issued": "2022",
    "indexRatio": 1.21636,
-   "price": 87.9375,
-   "dirty": 0.879891,
-   "ytm": 2.677
+   "price": 88.078125,
+   "dirty": 0.881298,
+   "ytm": 2.645
   },
   {
    "cusip": "912810FQ6",
@@ -1126,9 +1126,9 @@
    "name": "3.375% TIPS of April 2032",
    "issued": "2001",
    "indexRatio": 1.8996,
-   "price": 103.328125,
-   "dirty": 1.038844,
-   "ytm": 2.7
+   "price": 103.46875,
+   "dirty": 1.040251,
+   "ytm": 2.672
   },
   {
    "cusip": "91282CEZ0",
@@ -1140,9 +1140,9 @@
    "name": "0.625% TIPS of July 2032",
    "issued": "2022",
    "indexRatio": 1.16049,
-   "price": 89.71875,
-   "dirty": 0.899769,
-   "ytm": 2.616
+   "price": 89.859375,
+   "dirty": 0.901175,
+   "ytm": 2.587
   },
   {
    "cusip": "91282CGK1",
@@ -1154,9 +1154,9 @@
    "name": "1.125% TIPS of January 2033",
    "issued": "2023",
    "indexRatio": 1.13195,
-   "price": 91.25,
-   "dirty": 0.917147,
-   "ytm": 2.692
+   "price": 91.40625,
+   "dirty": 0.918709,
+   "ytm": 2.663
   },
   {
    "cusip": "91282CHP9",
@@ -1168,9 +1168,9 @@
    "name": "1.375% TIPS of July 2033",
    "issued": "2023",
    "indexRatio": 1.11021,
-   "price": 92.328125,
-   "dirty": 0.928961,
-   "ytm": 2.653
+   "price": 92.5,
+   "dirty": 0.930679,
+   "ytm": 2.623
   },
   {
    "cusip": "91282CJY8",
@@ -1182,9 +1182,9 @@
    "name": "1.750% TIPS of January 2034",
    "issued": "2024",
    "indexRatio": 1.09691,
-   "price": 93.75,
-   "dirty": 0.944728,
-   "ytm": 2.725
+   "price": 93.9375,
+   "dirty": 0.946603,
+   "ytm": 2.695
   },
   {
    "cusip": "91282CLE9",
@@ -1196,9 +1196,9 @@
    "name": "1.875% TIPS of July 2034",
    "issued": "2024",
    "indexRatio": 1.07456,
-   "price": 94.421875,
-   "dirty": 0.951963,
-   "ytm": 2.694
+   "price": 94.625,
+   "dirty": 0.953995,
+   "ytm": 2.663
   },
   {
    "cusip": "91282CML2",
@@ -1210,9 +1210,9 @@
    "name": "2.125% TIPS of January 2035",
    "issued": "2025",
    "indexRatio": 1.06842,
-   "price": 95.40625,
-   "dirty": 0.96284,
-   "ytm": 2.762
+   "price": 95.59375,
+   "dirty": 0.964715,
+   "ytm": 2.736
   },
   {
    "cusip": "91282CNS6",
@@ -1224,9 +1224,9 @@
    "name": "1.875% TIPS of July 2035",
    "issued": "2025",
    "indexRatio": 1.05008,
-   "price": 93.34375,
-   "dirty": 0.941182,
-   "ytm": 2.752
+   "price": 93.5625,
+   "dirty": 0.94337,
+   "ytm": 2.722
   },
   {
    "cusip": "91282CPU9",
@@ -1238,9 +1238,9 @@
    "name": "1.875% TIPS of January 2036",
    "issued": "2026",
    "indexRatio": 1.03768,
-   "price": 92.59375,
-   "dirty": 0.933682,
-   "ytm": 2.804
+   "price": 92.8125,
+   "dirty": 0.93587,
+   "ytm": 2.775
   },
   {
    "cusip": "91282CRE3",
@@ -1252,9 +1252,9 @@
    "name": "2.375% TIPS of July 2036",
    "issued": "2026",
    "indexRatio": 1.00961,
-   "price": 96.5625,
-   "dirty": 0.975435,
-   "ytm": 2.786
+   "price": 96.78125,
+   "dirty": 0.977622,
+   "ytm": 2.76
   },
   {
    "cusip": "912810QF8",
@@ -1266,9 +1266,9 @@
    "name": "2.125% TIPS of February 2040",
    "issued": "2010",
    "indexRatio": 1.56001,
-   "price": 90.859375,
-   "dirty": 0.915581,
-   "ytm": 2.968
+   "price": 91.109375,
+   "dirty": 0.918081,
+   "ytm": 2.944
   },
   {
    "cusip": "912810QP6",
@@ -1280,9 +1280,9 @@
    "name": "2.125% TIPS of February 2041",
    "issued": "2011",
    "indexRatio": 1.5397,
-   "price": 89.609375,
-   "dirty": 0.903081,
-   "ytm": 3.032
+   "price": 89.890625,
+   "dirty": 0.905893,
+   "ytm": 3.006
   },
   {
    "cusip": "912810QV3",
@@ -1294,9 +1294,9 @@
    "name": "0.750% TIPS of February 2042",
    "issued": "2012",
    "indexRatio": 1.4922,
-   "price": 71.75,
-   "dirty": 0.719966,
-   "ytm": 3.098
+   "price": 72.046875,
+   "dirty": 0.722935,
+   "ytm": 3.068
   },
   {
    "cusip": "912810RA8",
@@ -1308,9 +1308,9 @@
    "name": "0.625% TIPS of February 2043",
    "issued": "2013",
    "indexRatio": 1.46657,
-   "price": 68.359375,
-   "dirty": 0.685649,
-   "ytm": 3.134
+   "price": 68.640625,
+   "dirty": 0.688461,
+   "ytm": 3.106
   },
   {
    "cusip": "912810RF7",
@@ -1322,9 +1322,9 @@
    "name": "1.375% TIPS of February 2044",
    "issued": "2014",
    "indexRatio": 1.44676,
-   "price": 76.3125,
-   "dirty": 0.767646,
-   "ytm": 3.175
+   "price": 76.59375,
+   "dirty": 0.770459,
+   "ytm": 3.15
   },
   {
    "cusip": "912810RL4",
@@ -1336,9 +1336,9 @@
    "name": "0.750% TIPS of February 2045",
    "issued": "2015",
    "indexRatio": 1.43187,
-   "price": 66.46875,
-   "dirty": 0.667154,
-   "ytm": 3.197
+   "price": 66.734375,
+   "dirty": 0.66981,
+   "ytm": 3.172
   },
   {
    "cusip": "912810RR1",
@@ -1350,9 +1350,9 @@
    "name": "1.000% TIPS of February 2046",
    "issued": "2016",
    "indexRatio": 1.42303,
-   "price": 68.515625,
-   "dirty": 0.688444,
-   "ytm": 3.212
+   "price": 68.765625,
+   "dirty": 0.690944,
+   "ytm": 3.19
   },
   {
    "cusip": "912810RW0",
@@ -1364,9 +1364,9 @@
    "name": "0.875% TIPS of February 2047",
    "issued": "2017",
    "indexRatio": 1.39681,
-   "price": 65.40625,
-   "dirty": 0.65694,
-   "ytm": 3.22
+   "price": 65.671875,
+   "dirty": 0.659596,
+   "ytm": 3.197
   },
   {
    "cusip": "912810SB5",
@@ -1378,9 +1378,9 @@
    "name": "1.000% TIPS of February 2048",
    "issued": "2018",
    "indexRatio": 1.36733,
-   "price": 66.015625,
-   "dirty": 0.663444,
-   "ytm": 3.228
+   "price": 66.296875,
+   "dirty": 0.666257,
+   "ytm": 3.205
   },
   {
    "cusip": "912810SG4",
@@ -1392,9 +1392,9 @@
    "name": "1.000% TIPS of February 2049",
    "issued": "2019",
    "indexRatio": 1.33995,
-   "price": 64.984375,
-   "dirty": 0.653132,
-   "ytm": 3.222
+   "price": 65.296875,
+   "dirty": 0.656257,
+   "ytm": 3.197
   },
   {
    "cusip": "912810SM1",
@@ -1406,9 +1406,9 @@
    "name": "0.250% TIPS of February 2050",
    "issued": "2020",
    "indexRatio": 1.3115,
-   "price": 51.671875,
-   "dirty": 0.517541,
-   "ytm": 3.228
+   "price": 51.953125,
+   "dirty": 0.520353,
+   "ytm": 3.203
   },
   {
    "cusip": "912810SV1",
@@ -1420,9 +1420,9 @@
    "name": "0.125% TIPS of February 2051",
    "issued": "2021",
    "indexRatio": 1.29509,
-   "price": 48.359375,
-   "dirty": 0.484005,
-   "ytm": 3.214
+   "price": 48.640625,
+   "dirty": 0.486817,
+   "ytm": 3.189
   },
   {
    "cusip": "912810TE8",
@@ -1434,9 +1434,9 @@
    "name": "0.125% TIPS of February 2052",
    "issued": "2022",
    "indexRatio": 1.21124,
-   "price": 46.984375,
-   "dirty": 0.470255,
-   "ytm": 3.212
+   "price": 47.265625,
+   "dirty": 0.473067,
+   "ytm": 3.187
   },
   {
    "cusip": "912810TP3",
@@ -1448,9 +1448,9 @@
    "name": "1.500% TIPS of February 2053",
    "issued": "2023",
    "indexRatio": 1.13431,
-   "price": 69.65625,
-   "dirty": 0.701495,
-   "ytm": 3.225
+   "price": 69.984375,
+   "dirty": 0.704776,
+   "ytm": 3.202
   },
   {
    "cusip": "912810TY4",
@@ -1462,9 +1462,9 @@
    "name": "2.125% TIPS of February 2054",
    "issued": "2024",
    "indexRatio": 1.09865,
-   "price": 80.125,
-   "dirty": 0.808237,
-   "ytm": 3.229
+   "price": 80.46875,
+   "dirty": 0.811675,
+   "ytm": 3.207
   },
   {
    "cusip": "912810UH9",
@@ -1476,9 +1476,9 @@
    "name": "2.375% TIPS of February 2055",
    "issued": "2025",
    "indexRatio": 1.06855,
-   "price": 84.53125,
-   "dirty": 0.853122,
-   "ytm": 3.214
+   "price": 84.921875,
+   "dirty": 0.857028,
+   "ytm": 3.19
   },
   {
    "cusip": "912810US5",
@@ -1490,9 +1490,9 @@
    "name": "2.375% TIPS of February 2056",
    "issued": "2026",
    "indexRatio": 1.04039,
-   "price": 84.578125,
-   "dirty": 0.85359,
-   "ytm": 3.191
+   "price": 84.96875,
+   "dirty": 0.857497,
+   "ytm": 3.168
   }
  ]
 }
